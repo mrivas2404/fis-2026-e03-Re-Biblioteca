@@ -19,5 +19,5 @@ Equipo: EQ-07
 
 ## Seguimiento
 
-- Trello: https://trello.com/invite/b/6ab3e33246394935513be6a7/ATTI3df30ad85ea56c008e36736eb2d649b18BB98FE4/rebiblioteca-tablero
-- Classroom: entrega oficial
+- [Trello](https://trello.com/invite/b/6ab3e33246394935513be6a7/ATTI3df30ad85ea56c008e36736eb2d649b18BB98FE4/rebiblioteca-tablero)
+- [Classroom](https://classroom.google.com/u/1/c/ODc1NzMxODg4OTkw?hl=es)
