@@ -14,7 +14,7 @@
 ## 2. Información que ya tengo (Fuentes con respaldo en B2)
 - **Fuente real:**
   - `F-01`: *Propuesta Inicial del Proyecto v0* (2026-09-08, Apartados A.2 y B.6), en `docs/U1/Propuesta_Proyecto_FIS_Biblioteca-v2.pdf`.
-  - `F-02`: *Expediente de Modelo de Negocio AS-IS y TO-BE (`U2-E01`)* y *Tabla `To-Be_software.pdf`* (2026-10-27), en `docs/U2/U2-E01_MarioAlbertoRivasEscobar.pdf` y `docs/U2/To-Be_software.pdf`.
+  - `F-02`: *Expediente de Modelo de Negocio AS-IS y TO-BE (`U2-E01`)* y *Tabla `To-Be_software.pdf`* (2026-10-27), en `docs/U2/U2-E01_MarioAlbertoRivasEscobar.pdf`.
 - **Hallazgo comprobable:** En `F-01` y `F-02` se estableció que el archivo local actual permite guardar accesos sin verificar la vigencia de la matrícula en el padrón oficial y carece de restricciones contra la eliminación o edición de filas históricas. En el diagrama TO-BE (`F-02`) se determinó que cuando el rombo de decisión evalúa `[No]`, el sistema debe detener la transacción y desplegar un aviso de error en pantalla.
 
 ## 3. Necesidad identificada (B3)
