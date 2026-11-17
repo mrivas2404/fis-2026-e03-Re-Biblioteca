@@ -5,15 +5,15 @@
 **Proyecto:** RE: Biblioteca (Equipo EQ08 - Pibbles)  
 **Responsable (Desarrollo / Prototipado):** Mario Alberto Rivas Escobar  
 **Herramienta utilizada:** Excalidraw (`recorrido-principal.png` y `recorrido-principal.excalidraw`)  
-**Fecha:** 2026-11-12  
+**Fecha:** 2026-11-16  
 
 ---
 
 ## 1. Alcance y trazabilidad del recorrido bocetado
 
-- **Actores participantes:** Estudiante o docente (captura de matrícula en la entrada) y personal encargado / administrativo de la biblioteca (supervisión operativa y consulta del resumen semanal).
-- **Requisitos funcionales y no funcionales vinculados:** `RF-01`, `RF-02`, `RF-03`, `RF-05`, `RF-06` y `RNF-01`.
-- **Archivos gráficos adjuntos en esta carpeta:**
+- **Actores participantes:** Estudiante o docente (captura de matrícula en la entrada) y personal encargado / administrativo de la biblioteca (supervisión operativa y consulta del panel semanal).
+- **Requisitos funcionales y no funcionales vinculados:** `RF-01`, `RF-02`, `RF-03`, `RF-04`, `RF-05`, `RF-06` y `RNF-01`.
+- **Estructura visual (cuadrícula 2x2 de pantallas):**
   - Imagen estática: `docs/U3/prototipo/recorrido-principal.png`
   - Archivo fuente editable: `docs/U3/prototipo/recorrido-principal.excalidraw`
 
@@ -21,10 +21,10 @@
 
 ## 2. Descripción de los 4 bloques numerados del recorrido TO-BE
 
-| Bloque | Nombre de etapa | Descripción operativa y elementos en pantalla | Requisitos vinculados |
+| Bloque | Pantalla / Etapa | Elementos de interfaz y flujo operativo | Requisitos vinculados |
 | :--- | :--- | :--- | :--- |
-| **01** | **Inicio** | Pantalla principal del módulo web de control de acceso en la computadora de la entrada. Muestra el título del sistema, el selector de tipo de movimiento (`Entrada` / `Salida`), el indicador de estado de conexión y los accesos superiores para el personal autorizado («Actualizar padrón CSV» y «Ver Resumen Semanal»). | `RF-01`, `RF-04` |
-| **02** | **Acción** | El usuario selecciona el tipo de movimiento, introduce su matrícula institucional en el campo de captura (ej. `241000164` o `00000000`) y presiona el botón principal **«Validar y Registrar»** para disparar la consulta contra el padrón escolar vigente. | `RF-01` |
-| **03A** | **Respuesta inmediata (Éxito — `[Sí]`)** | Si la matrícula existe y figura como activa en el padrón, el sistema registra de inmediato el movimiento con la fecha y hora exactas del servidor y muestra un mensaje verde de confirmación en pantalla indicando que el acceso quedó almacenado de forma permanente (sin botones de eliminación ni edición). | `RF-01`, `RF-05`, `RNF-01` |
-| **03B** | **Respuesta inmediata (Error / Alternativa — `[No]`)** | Si la matrícula no existe o aparece inactiva, el sistema detiene la transacción sin insertar filas en la base de datos y despliega una alerta roja explicativa: *«Error: Matrícula no encontrada en el padrón escolar activo»*. Ofrece dos salidas: botón para reintentar la captura tras verificar la credencial física o el acceso supervisado para el encargado («Registro manual con motivo obligatorio»). | `RF-03`, `RF-06` |
-| **04** | **Resultado** | Vista de consulta administrativa (**Resumen Semanal e Historial**), donde se visualiza el conteo total y diario de entradas válidas registradas en la semana (excluyendo los intentos rechazados) junto con la tabla del historial inmutable de movimientos. | `RF-02`, `RF-05`, `RNF-01` |
+| **01** | **Inicio** (`RE: Biblioteca / Inicio`) | Vista inicial del módulo web de control de acceso. Incluye la barra superior de navegación (`Control de Acceso`, `Resumen Semanal`, `Actualizar Padrón CSV`) y la tarjeta central **«Control de Acceso - Biblioteca»** con el selector de movimiento (`Entrada` / `Salida`), el campo vacío **Matrícula Institucional** (`Ej. 241000164`) y el botón **«Validar y Registrar»**. | `RF-01`, `RF-04` |
+| **02** | **Acción** (`RE: Biblioteca / Captura de Matrícula`) | El usuario selecciona el tipo de movimiento, captura su matrícula institucional en el campo activo (`241000164`) y ejecuta clic sobre el botón **«Validar y Registrar»**, mostrando debajo el indicador de proceso en curso (*«Consultando padrón escolar vigente...»*). | `RF-01` |
+| **03A** | **Respuesta inmediata — Éxito `[Sí]`** (`RE: Biblioteca / Validación en Tiempo Real`) | Tarjeta verde de confirmación (**«Acceso Confirmado»**) cuando la matrícula existe y está activa en el padrón. Muestra el movimiento almacenado de forma permanente (`Entrada \| 15/11/2026 - 10:30 AM`) e indica que el registro queda protegido sin opciones de edición ni borrado. | `RF-01`, `RF-05`, `RNF-01` |
+| **03B** | **Respuesta inmediata — Error / Alternativa `[No]`** (`RE: Biblioteca / Validación en Tiempo Real`) | Tarjeta roja de rechazo (**«Error: Matrícula no encontrada en padrón»**) cuando la matrícula no existe o figura inactiva. Detiene la transacción sin insertar filas en el historial y despliega dos botones de salida: **«Reintentar Captura»** y **«Registro Manual con Motivo (RF-06)»**. | `RF-03`, `RF-06` |
+| **04** | **Resultado** (`RE: Biblioteca / Resumen Semanal`) | Vista del **Panel de Resumen Semanal** con 3 tarjetas superiores de indicadores (**Entradas Semana**, **Entradas Hoy** y **Rechazadas**) y la tabla inferior **Historial Inmutable de Movimientos**, desplegada en modo de solo lectura sin botones para editar o eliminar registros. | `RF-02`, `RF-03`, `RNF-01` |
