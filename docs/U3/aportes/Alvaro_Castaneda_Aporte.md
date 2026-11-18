@@ -1,5 +1,5 @@
-<!-- Archivo: docs/U3/aportes/Alvaro_Castaneda_Aporte.md -->
-# Aporte individual — Álvaro Emiliano Castañeda Saavedra
+<!-- Archivo: docs/U3/aportes/alvaro_castaneda_aporte.md -->
+# Aporte individual — Alvaro Emiliano Castaneda Saavedra
 
 **Proyecto:** RE: Biblioteca (Equipo 7 — `EQ07 - Pibbles`)  
 **Sección del proceso asignada:** Pasos 2 y 3 del TO-BE (Validación de matrícula en la entrada de la biblioteca y resumen semanal de entradas registradas)  
@@ -32,4 +32,4 @@
   - *Criterio (Alternativa):* **Dado** que la persona deja vacío el campo de matrícula, **Cuando** intenta presionar «Validar y Registrar», **Entonces** el sistema no envía la consulta y muestra un texto pidiendo escribir la matrícula.
 - **RF-02 (Funcional | Prioridad P2 | Origen: `F-01, F-02 → N-02` | Estado: Por validar):**
   - *Enunciado:* «El sistema debe mostrar en pantalla un resumen semanal con el conteo de las entradas registradas que pasaron la validación de matrícula para consulta del personal administrativo».
-  - *Criterio (Éxito):* **Dado** que existen entradas validadas y guardadas en la semana y también intentos rechazados por matrícula mal escrita, **Cuando** administración o el encargado abre «Resumen semanal» (`Vista 04`), **Entonces** el sistema muestra el conteo por día sumando únicamente las entradas válidas y excluyendo las rechazadass.
+  - *Criterio (Éxito):* **Dado** que existen entradas validadas y guardadas en la semana y también intentos rechazados por matrícula mal escrita, **Cuando** administración o el encargado abre «Resumen semanal» (`Vista 04`), **Entonces** el sistema muestra el conteo por día sumando únicamente las entradas válidas y excluyendo las rechazadas.
