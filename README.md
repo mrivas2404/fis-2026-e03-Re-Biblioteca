@@ -1,6 +1,6 @@
 # fis-2026-e03-Re-Biblioteca
 
-Repositorio para el proyecto **RE: Biblioteca** — Equipo: **EQ-08 (Pibbles)**  
+Repositorio para el proyecto **RE: Biblioteca** — Equipo: **EQ-07 (Pibbles)**  
 Materia: Fundamentos de Ingeniería de Software (`SCC-1007`) | Docente: Ruth Aivi Chávez Rodríguez
 
 ## Integrantes
