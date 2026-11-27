@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-11-27T16:00:00.000Z" agent="RE-Biblioteca-EQ07" version="24.7.17" type="device">
+  <diagram id="dom-u4" name="U4-E01 Modelo de Dominio">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1050" pageHeight="480" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="d_pad" value="PadronEscolar&#xa;─────────────────&#xa;Lista oficial semestral&#xa;Ej.: Padrón 2026-2 (CSV/JSON)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1B365D;strokeWidth=1.8;fontSize=11;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="60" y="90" width="210" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="d_usr" value="UsuarioEscolar&#xa;─────────────────&#xa;Estudiante o docente escolar&#xa;Ej.: Matrícula 241000164 (Activa)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1B365D;strokeWidth=1.8;fontSize=11;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="400" y="90" width="220" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="d_reg" value="RegistroAcceso&#xa;─────────────────&#xa;Evento inmutable de entrada/salida&#xa;Ej.: ACC-342 · 17/11/2026 09:15:22" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#0F4C81;strokeWidth=2;fontSize=11;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="750" y="90" width="230" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="d_res" value="ResumenSemanal&#xa;─────────────────&#xa;Conteo administrativo de entradas&#xa;Ej.: Semana 16–20 nov (342)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FDF4;strokeColor=#166534;strokeWidth=1.8;fontSize=11;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="400" y="310" width="220" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="d_exc" value="ExcepcionManual&#xa;─────────────────&#xa;Justificación y comprobante verificado&#xa;Ej.: Horario oficial vigente" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;strokeWidth=1.8;fontSize=11;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="750" y="310" width="230" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="d_cola" value="RespaldoLocalOffline&#xa;─────────────────&#xa;Cola temporal sin conexión (FIFO)&#xa;Ej.: Lote pendiente de sincronizar" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#475569;strokeWidth=1.8;fontSize=11;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="60" y="310" width="210" height="95" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dr1" value="contiene" style="endArrow=none;html=1;strokeColor=#1B365D;strokeWidth=1.5;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="d_pad" target="d_usr"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m1a" value="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#1B365D;" vertex="1" parent="1"><mxGeometry x="275" y="112" width="25" height="20" as="geometry" /></mxCell>
+        <mxCell id="m1b" value="1..*" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#1B365D;" vertex="1" parent="1"><mxGeometry x="368" y="112" width="32" height="20" as="geometry" /></mxCell>
+
+        <mxCell id="dr2" value="realiza" style="endArrow=none;html=1;strokeColor=#1B365D;strokeWidth=1.5;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="d_usr" target="d_reg"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m2a" value="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#1B365D;" vertex="1" parent="1"><mxGeometry x="625" y="112" width="25" height="20" as="geometry" /></mxCell>
+        <mxCell id="m2b" value="0..*" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#1B365D;" vertex="1" parent="1"><mxGeometry x="716" y="112" width="34" height="20" as="geometry" /></mxCell>
+
+        <mxCell id="dr3" value="integra" style="endArrow=none;html=1;strokeColor=#166534;strokeWidth=1.5;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="d_reg" target="d_res"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m3a" value="0..*" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#166534;" vertex="1" parent="1"><mxGeometry x="720" y="190" width="35" height="20" as="geometry" /></mxCell>
+        <mxCell id="m3b" value="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#166534;" vertex="1" parent="1"><mxGeometry x="615" y="285" width="25" height="20" as="geometry" /></mxCell>
+
+        <mxCell id="dr4" value="justifica" style="endArrow=none;html=1;strokeColor=#B45309;strokeWidth=1.5;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="d_reg" target="d_exc"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m4a" value="1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#B45309;" vertex="1" parent="1"><mxGeometry x="870" y="190" width="25" height="20" as="geometry" /></mxCell>
+        <mxCell id="m4b" value="0..1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#B45309;" vertex="1" parent="1"><mxGeometry x="870" y="285" width="35" height="20" as="geometry" /></mxCell>
+
+        <mxCell id="dr5" value="resguarda temporalmente" style="endArrow=none;html=1;strokeColor=#475569;strokeWidth=1.5;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="d_cola" target="d_reg"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m5a" value="0..1" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#475569;" vertex="1" parent="1"><mxGeometry x="268" y="282" width="35" height="20" as="geometry" /></mxCell>
+        <mxCell id="m5b" value="0..*" style="text;html=1;fontSize=11;fontStyle=1;fontColor=#475569;" vertex="1" parent="1"><mxGeometry x="710" y="155" width="35" height="20" as="geometry" /></mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
