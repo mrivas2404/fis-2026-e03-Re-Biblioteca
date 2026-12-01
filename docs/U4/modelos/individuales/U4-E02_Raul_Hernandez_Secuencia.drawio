@@ -1,0 +1,142 @@
+<mxfile host="app.diagrams.net" modified="2026-11-30T21:00:00.000Z" agent="Mozilla/5.0" version="24.7.17" type="device">
+  <diagram id="seq-rf06-raul" name="Secuencia RF-06 Registro Manual">
+    <mxGraphModel dx="1420" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title_box" value="&lt;b&gt;Diagrama de Secuencia Individual (U4-E02) — RF-06: Registro Manual Supervisado con Motivo Obligatorio&lt;/b&gt;&lt;br&gt;Proyecto: RE: Biblioteca (Equipo 7 - EQ07 - Pibbles) | Autor: Raúl Hernández García (Coordinación)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#475569;fontColor=#0f172a;fontSize=13;align=center;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_box" value="&lt;b&gt;EncargadoBiblioteca&lt;/b&gt;&lt;br&gt;(Actor)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;strokeColor=#0f172a;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="50" y="95" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_box" value="&lt;b&gt;:InterfazMostrador&lt;/b&gt;&lt;br&gt;(Vista 03B / Modal RF-06)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;strokeColor=#0f172a;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="290" y="95" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_box" value="&lt;b&gt;:ControladorAcceso&lt;/b&gt;&lt;br&gt;(Servicio Coordinador)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;strokeColor=#0f172a;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="540" y="95" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_box" value="&lt;b&gt;:ExcepcionManual&lt;/b&gt;&lt;br&gt;(Entidad de Regla RF-06)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;strokeColor=#0f172a;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="790" y="95" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_box" value="&lt;b&gt;:RegistroAcceso&lt;/b&gt;&lt;br&gt;(Historial Inmutable RNF-01)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;strokeColor=#0f172a;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="95" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" value="" style="endArrow=none;dashed=1;html=1;dashPattern=6 6;strokeWidth=1.5;strokeColor=#64748b;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="130" y="145" as="sourcePoint" />
+            <mxPoint x="130" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l2" value="" style="endArrow=none;dashed=1;html=1;dashPattern=6 6;strokeWidth=1.5;strokeColor=#64748b;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="375" y="145" as="sourcePoint" />
+            <mxPoint x="375" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l3" value="" style="endArrow=none;dashed=1;html=1;dashPattern=6 6;strokeWidth=1.5;strokeColor=#64748b;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="625" y="145" as="sourcePoint" />
+            <mxPoint x="625" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l4" value="" style="endArrow=none;dashed=1;html=1;dashPattern=6 6;strokeWidth=1.5;strokeColor=#64748b;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="875" y="145" as="sourcePoint" />
+            <mxPoint x="875" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l5" value="" style="endArrow=none;dashed=1;html=1;dashPattern=6 6;strokeWidth=1.5;strokeColor=#64748b;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1130" y="145" as="sourcePoint" />
+            <mxPoint x="1130" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1" value="1. seleccionarRegistroManual(matricula)" style="endArrow=block;endFill=1;html=1;strokeWidth=1.5;strokeColor=#0f172a;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="130" y="185" as="sourcePoint" />
+            <mxPoint x="375" y="185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2" value="2. capturarExcepcion(matricula, comprobante, motivo)" style="endArrow=block;endFill=1;html=1;strokeWidth=1.5;strokeColor=#0f172a;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="130" y="230" as="sourcePoint" />
+            <mxPoint x="375" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3" value="3. procesarAccesoManual(matricula, comprobante, motivo)" style="endArrow=block;endFill=1;html=1;strokeWidth=1.5;strokeColor=#0f172a;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="375" y="275" as="sourcePoint" />
+            <mxPoint x="625" y="275" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4" value="4. validarReglaExcepcion(comprobante, motivo)" style="endArrow=block;endFill=1;html=1;strokeWidth=1.5;strokeColor=#0f172a;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="625" y="320" as="sourcePoint" />
+            <mxPoint x="875" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4_ret" value="4.1 esValida: Boolean" style="endArrow=open;endFill=0;dashed=1;html=1;strokeWidth=1.5;strokeColor=#334155;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="875" y="360" as="sourcePoint" />
+            <mxPoint x="625" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt_frame" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0284c7;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="65" y="390" width="1135" height="370" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_tab" value="&lt;b&gt;alt&lt;/b&gt;" style="shape=card;whiteSpace=wrap;html=1;size=14;fillColor=#0284c7;strokeColor=#0284c7;fontColor=#ffffff;fontSize=12;align=center;" vertex="1" parent="1">
+          <mxGeometry x="65" y="390" width="55" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_cond1" value="&lt;b&gt;[motivo no vacío y comprobante físico vigente]&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#0369a1;" vertex="1" parent="1">
+          <mxGeometry x="135" y="394" width="360" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="m5a" value="5a. guardarAccesoExcepcional(matricula, tipoMov, horaServidor, motivo)" style="endArrow=block;endFill=1;html=1;strokeWidth=1.5;strokeColor=#15803d;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="625" y="450" as="sourcePoint" />
+            <mxPoint x="1130" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m5a_ret" value="5a.1 folioAcceso (inmutable, origen=MANUAL_EXCEPCIONAL)" style="endArrow=open;endFill=0;dashed=1;html=1;strokeWidth=1.5;strokeColor=#15803d;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1130" y="495" as="sourcePoint" />
+            <mxPoint x="625" y="495" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6a" value="6a. confirmarRegistroManual(folioAcceso, horaServidor)" style="endArrow=open;endFill=0;dashed=1;html=1;strokeWidth=1.5;strokeColor=#15803d;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="625" y="535" as="sourcePoint" />
+            <mxPoint x="375" y="535" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m7a" value="7a. mostrarConfirmacion(&quot;[OK] ACCESO MANUAL REGISTRADO&quot;)" style="endArrow=open;endFill=0;dashed=1;html=1;strokeWidth=1.5;strokeColor=#15803d;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="375" y="575" as="sourcePoint" />
+            <mxPoint x="130" y="575" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt_div" value="" style="endArrow=none;dashed=1;html=1;dashPattern=8 6;strokeWidth=1.5;strokeColor=#0284c7;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="65" y="605" as="sourcePoint" />
+            <mxPoint x="1200" y="605" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt_cond2" value="&lt;b&gt;[motivo vacío o sin comprobante vigente]&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=11;fontColor=#b91c1c;" vertex="1" parent="1">
+          <mxGeometry x="135" y="612" width="360" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="m5b" value="5b. impedirGuardado(&quot;Motivo obligatorio faltante&quot;)" style="endArrow=open;endFill=0;dashed=1;html=1;strokeWidth=1.5;strokeColor=#b91c1c;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="625" y="675" as="sourcePoint" />
+            <mxPoint x="375" y="675" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6b" value="6b. mostrarAlerta(&quot;[!] ERROR: Anote el motivo de la excepción&quot;)" style="endArrow=open;endFill=0;dashed=1;html=1;strokeWidth=1.5;strokeColor=#b91c1c;fontSize=11;verticalAlign=bottom;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="375" y="725" as="sourcePoint" />
+            <mxPoint x="130" y="725" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
