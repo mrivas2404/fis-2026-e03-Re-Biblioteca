@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-11-27T16:00:00.000Z" agent="RE-Biblioteca-EQ07" version="24.7.17" type="device">
+  <diagram id="seq-alvaro" name="U4-E02 Alvaro Castaneda (RF-02)">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="adm" value="PersonalAdmin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#1B365D;fillColor=#EFF6FF;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="95" y="20" width="30" height="54" as="geometry" />
+        </mxCell>
+
+        <mxCell id="adm_line" style="endArrow=none;dashed=1;html=1;strokeColor=#64748B;strokeWidth=1.3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="100" as="sourcePoint" />
+            <mxPoint x="110" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="ui" value=":InterfazResumen" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1B365D;fontColor=#FFFFFF;strokeColor=#1B365D;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="272" y="30" width="156" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ui_line" style="endArrow=none;dashed=1;html=1;strokeColor=#64748B;strokeWidth=1.3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="74" as="sourcePoint" />
+            <mxPoint x="350" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="res" value=":ResumenSemanal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1B365D;fontColor=#FFFFFF;strokeColor=#1B365D;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="532" y="30" width="156" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="res_line" style="endArrow=none;dashed=1;html=1;strokeColor=#64748B;strokeWidth=1.3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="74" as="sourcePoint" />
+            <mxPoint x="610" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="reg" value=":RegistroAcceso" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1B365D;fontColor=#FFFFFF;strokeColor=#1B365D;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="792" y="30" width="156" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="reg_line" style="endArrow=none;dashed=1;html=1;strokeColor=#64748B;strokeWidth=1.3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="870" y="74" as="sourcePoint" />
+            <mxPoint x="870" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="alt_frame" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;width=45;height=22;boundedLbl=1;verticalAlign=top;align=left;spacingLeft=5;fillColor=none;strokeColor=#0F4C81;strokeWidth=1.6;fontStyle=1;fontSize=11;fontColor=#0F4C81;" vertex="1" parent="1">
+          <mxGeometry x="60" y="285" width="880" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_c1" value="[existen entradas válidas en la semana seleccionada]" style="text;html=1;align=left;fontSize=10;fontStyle=1;fontColor=#166534;" vertex="1" parent="1">
+          <mxGeometry x="115" y="288" width="810" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="alt_div" style="endArrow=none;dashed=1;html=1;strokeColor=#0F4C81;strokeWidth=1.3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="405" as="sourcePoint" />
+            <mxPoint x="940" y="405" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt_c2" value="[sin entradas en el periodo o falla al consultar historial]" style="text;html=1;align=left;fontSize=10;fontStyle=1;fontColor=#B91C1C;" vertex="1" parent="1">
+          <mxGeometry x="75" y="409" width="850" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="msg_1" value="1. solicitarResumenSemanal(semanaInicio)" style="endArrow=classic;html=1;strokeColor=#0F4C81;strokeWidth=1.6;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="135" as="sourcePoint" />
+            <mxPoint x="350" y="135" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="msg_2" value="2. calcularConteoSemanal(semanaInicio)" style="endArrow=classic;html=1;strokeColor=#0F4C81;strokeWidth=1.6;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="175" as="sourcePoint" />
+            <mxPoint x="610" y="175" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="msg_3" value="3. consultarPorSemana(semanaInicio, soloValidadas=true)" style="endArrow=classic;html=1;strokeColor=#0F4C81;strokeWidth=1.6;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="215" as="sourcePoint" />
+            <mxPoint x="870" y="215" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="msg_4" value="4. listaEntradasValidas (excluye rechazos RF-03)" style="endArrow=open;dashed=1;html=1;strokeColor=#334155;strokeWidth=1.4;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="870" y="255" as="sourcePoint" />
+            <mxPoint x="610" y="255" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="msg_5" value="5a. resumen(total=342, desgloseLunVie)" style="endArrow=open;dashed=1;html=1;strokeColor=#334155;strokeWidth=1.4;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="330" as="sourcePoint" />
+            <mxPoint x="350" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="msg_6" value="6a. mostrarResumen(&quot;TOTAL ENTRADAS VALIDAS: 342&quot;)" style="endArrow=open;dashed=1;html=1;strokeColor=#334155;strokeWidth=1.4;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="370" as="sourcePoint" />
+            <mxPoint x="110" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="msg_7" value="5b. resumenVacio(total=0) / errorConsulta" style="endArrow=open;dashed=1;html=1;strokeColor=#334155;strokeWidth=1.4;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="445" as="sourcePoint" />
+            <mxPoint x="350" y="445" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="msg_8" value="6b. mostrarAviso(&quot;0 entradas registradas&quot; o error de consulta)" style="endArrow=open;dashed=1;html=1;strokeColor=#334155;strokeWidth=1.4;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="485" as="sourcePoint" />
+            <mxPoint x="110" y="485" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
