@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-11-27T16:00:00.000Z" agent="RE-Biblioteca-EQ07" version="24.7.17" type="device">
+  <diagram id="cls-u4" name="U4-E01 Diagrama de Clases">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1040" pageHeight="480" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="c_pad" value="PadronEscolar" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#1B365D;fontColor=#FFFFFF;strokeColor=#1B365D;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="270" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="c_pad_a" value="- semestre: String
+- fechaActualizacion: Date
+- fuenteArchivo: String" style="text;strokeColor=#1B365D;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=10;fontColor=#0F172A;" vertex="1" parent="c_pad">
+          <mxGeometry y="30" width="270" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="c_pad_o" value="+ importarArchivo(archivo: File): Integer
++ buscarMatriculaActiva(mat: String): Boolean" style="text;strokeColor=#1B365D;fillColor=#F8FAFC;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=10;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="c_pad">
+          <mxGeometry y="92" width="270" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_usr" value="UsuarioEscolar" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#1B365D;fontColor=#FFFFFF;strokeColor=#1B365D;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="390" y="40" width="230" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="c_usr_a" value="- matricula: String
+- nombre: String
+- activo: Boolean" style="text;strokeColor=#1B365D;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=10;fontColor=#0F172A;" vertex="1" parent="c_usr">
+          <mxGeometry y="30" width="230" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="c_usr_o" value="+ estaActivo(): Boolean
++ obtenerMatricula(): String" style="text;strokeColor=#1B365D;fillColor=#F8FAFC;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=10;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="c_usr">
+          <mxGeometry y="92" width="230" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_reg" value="RegistroAcceso" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#1B365D;fontColor=#FFFFFF;strokeColor=#1B365D;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="700" y="30" width="280" height="172" as="geometry" />
+        </mxCell>
+        <mxCell id="c_reg_a" value="- folio: String
+- matricula: String
+- tipoMovimiento: String
+- fechaHoraServidor: DateTime
+- origen: String" style="text;strokeColor=#1B365D;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=10;fontColor=#0F172A;" vertex="1" parent="c_reg">
+          <mxGeometry y="30" width="280" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c_reg_o" value="+ guardarInmutable(): Boolean
++ consultarPorSemana(inicio: Date): List" style="text;strokeColor=#1B365D;fillColor=#F8FAFC;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=10;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="c_reg">
+          <mxGeometry y="120" width="280" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_cola" value="ColaOfflineLocal" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#1B365D;fontColor=#FFFFFF;strokeColor=#1B365D;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="270" width="290" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="c_cola_a" value="- idLocal: String
+- estadoSync: String
+- timestampLocal: DateTime" style="text;strokeColor=#1B365D;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=10;fontColor=#0F172A;" vertex="1" parent="c_cola">
+          <mxGeometry y="30" width="290" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="c_cola_o" value="+ encolarMovimiento(reg: RegistroAcceso): Boolean
++ sincronizarFIFO(): Integer" style="text;strokeColor=#1B365D;fillColor=#F8FAFC;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=10;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="c_cola">
+          <mxGeometry y="92" width="290" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_res" value="ResumenSemanal" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#1B365D;fontColor=#FFFFFF;strokeColor=#1B365D;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="385" y="270" width="265" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="c_res_a" value="- semanaInicio: Date
+- totalEntradasValidas: Integer
+- desgloseDiario: Map" style="text;strokeColor=#1B365D;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=10;fontColor=#0F172A;" vertex="1" parent="c_res">
+          <mxGeometry y="30" width="265" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="c_res_o" value="+ calcularConteoSemanal(inicio: Date): Integer
++ excluirRechazos(): Boolean" style="text;strokeColor=#1B365D;fillColor=#F8FAFC;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=10;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="c_res">
+          <mxGeometry y="92" width="265" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_exc" value="ExcepcionManual" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#1B365D;fontColor=#FFFFFF;strokeColor=#1B365D;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="700" y="270" width="280" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="c_exc_a" value="- motivo: String
+- comprobanteTipo: String
+- autorizadoPor: String" style="text;strokeColor=#1B365D;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=10;fontColor=#0F172A;" vertex="1" parent="c_exc">
+          <mxGeometry y="30" width="280" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="c_exc_o" value="+ validarComprobante(): Boolean
++ validarMotivoObligatorio(): Boolean" style="text;strokeColor=#1B365D;fillColor=#F8FAFC;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=10;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="c_exc">
+          <mxGeometry y="92" width="280" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="cl1" value="1          contiene          1..*" style="endArrow=none;html=1;strokeColor=#1B365D;strokeWidth=1.5;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_pad" target="c_usr"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="cl2" value="1          realiza          0..*" style="endArrow=none;html=1;strokeColor=#1B365D;strokeWidth=1.5;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_usr" target="c_reg"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="cl3" value="1    justifica    0..1" style="endArrow=none;html=1;strokeColor=#B45309;strokeWidth=1.5;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_reg" target="c_exc"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="cl4" value="0..*   integra   1" style="endArrow=none;html=1;strokeColor=#166534;strokeWidth=1.5;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_reg" target="c_res"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="cl5" value="0..1  respalda  0..*" style="endArrow=open;dashed=1;html=1;strokeColor=#475569;strokeWidth=1.4;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_cola" target="c_reg"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
