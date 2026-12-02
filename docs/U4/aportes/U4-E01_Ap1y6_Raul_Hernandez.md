@@ -1,4 +1,4 @@
-# Aporte U4-E01 — Apartados 1 y 6 (Coordinación e Integración)
+# Aporte U4-E01 — Apartados 1 y 6 (Coordinación)
 
 **Responsable:** Raúl Hernández García (Coordinación y apoyo QA)  
 **Apoyo:** Álvaro Emiliano Castañeda Saavedra (Alcance) y Equipo 7 (Validación en `u4-integracion`)  
