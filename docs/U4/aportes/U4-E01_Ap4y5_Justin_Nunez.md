@@ -1,6 +1,6 @@
 # Aporte U4-E01 — Apartados 4 y 5 (Desarrollo)
 **Responsable:** Justin Emmanuel Núñez Díaz (Desarrollo)  
-**Apoyo:** Mario Alberto Rivas Escobar (Diccionario) y Raúl Hernández García (QA Secuencia)  
+**Apoyo:** Mario Alberto Rivas Escobar (Diccionario) y Raúl Hernández García (QA Secuencia).  
 **Proyecto:** RE: Biblioteca — Control de Acceso Escolar (Equipo 7 - EQ07 - Pibbles)
 
 ---
@@ -50,3 +50,4 @@ Se modelan 6 clases de diseño derivadas del dominio con atributos privados (`-`
 * **Validación y padrón (`PadronEscolar`):** Carga de CSV/JSON y comprobación contra padrón activo.
 * **Persistencia inmutable (`RegistroAcceso`):** Inserción con hora del servidor y restricción de privilegios `DELETE`/`UPDATE`.
 * **Continuidad y reportes (`ColaOfflineLocal` / `ResumenSemanal`):** Resguardo temporal FIFO sin red y cálculo de conteos semanales.
+- **Respaldo editable:** Todos los mensajes y operaciones descritos corresponden exactamente con `U4-E01_Clases.drawio` y `U4-E01_Secuencia.drawio`, listos para consolidarse en la rama `integracion`.
