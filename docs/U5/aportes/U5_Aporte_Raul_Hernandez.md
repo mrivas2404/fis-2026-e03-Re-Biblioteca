@@ -18,3 +18,4 @@ Los datos a proteger son el historial en RegistroAcceso (matrícula, movimiento 
 ## Apartado H.2 · Bitácora, retrospectiva y transferencia (`U5-E04`)
 - **Aportación real:** Audité trazabilidad U3–U4 de Fichados (Bloque 5, U5-E03), redacté Estado real (A) y Seguridad (C.1), chequé coincidencia con fuentes de U3 y escribí G.2 (RF-06). Verificable en docs/U5/aportes/U5_Aporte_Raul_Hernandez.md y los PR en main.
 - **Aprendizaje y transferencia:** Aprendí a dejar explícito qué reglas siguen como propuesta y definir qué parte asigna la hora del servidor; habría hecho las entrevistas B4 antes. Quien continúe debe validar los comprobantes de RF-06 con el encargado.
+.
