@@ -1,46 +1,60 @@
-  # fis-2026-e03-Re-Biblioteca
+# RE: Biblioteca — Control de Acceso Escolar
 
-  Repositorio del proyecto **RE: Biblioteca — Control de Acceso Escolar**  
-  **Equipo:** Equipo 7 (`EQ07 - Pibbles`) · **Materia:** Fundamentos de Ingeniería de Software (`SCC-1007`) · **Grupo:** 5A  
-  **Docente:** Ruth Aivi Chávez Rodríguez
+**Asignatura:** Fundamentos de Ingeniería de Software (SCC-1007)  
+**Estado:** Propuesta de software documentada (análisis y diseño); aplicación no implementada.  
+**Última actualización:** 10 de diciembre de 2026.
 
-  ## Estado real del proyecto
+## 1. Contexto del proyecto
 
-  **Propuesta documentada y modelada.**  
-  El proyecto cuenta con propuesta inicial (U1), procesos `AS-IS` y `TO-BE` (U2), ocho requisitos verificables (`RF-01` a `RF-06`, `RNF-01`, `RNF-02`) con boceto exploratorio (U3), modelo de análisis UML con diagramas editables (U4) y plan de calidad, análisis individual y continuidad (U5). **No existe software programado ni pruebas ejecutadas.** Las reglas operativas —incluido el registro manual excepcional (`RF-06`)— siguen como propuestas pendientes de confirmar en campo con la biblioteca y Control Escolar (ver Apartado F del informe U5).
+- **Problema:** En la biblioteca escolar el registro de entradas y salidas se realiza en una computadora local sin verificar si la matrícula existe o sigue vigente, permite borrar filas del historial y no genera reportes semanales confiables; esto afecta a estudiantes, docentes, encargado de biblioteca y personal administrativo.
+- **Objetivo:** Proponer una aplicación web de control de acceso que valide cada matrícula contra el padrón oficial semestral, proteja el historial contra borrados o ediciones y muestre un resumen semanal confiable de entradas válidas.
+- **Alcance:** Incluye validación de matrícula al entrar o salir (`RF-01`), bloqueo con aviso ante matrícula inexistente o inactiva (`RF-03`), registro automático con fecha y hora del servidor (`RF-05`), historial inmutable (`RNF-01`), resumen semanal (`RF-02`), carga semestral del padrón CSV/JSON (`RF-04`), resguardo local sin conexión (`RNF-02`) y propuesta de registro manual supervisado (`RF-06`). Quedan fuera préstamos y devoluciones de libros, catálogo bibliográfico, multas y aplicación móvil nativa.
+- **Logros del proyecto (puntos fuertes):** Se construyó trazabilidad completa de U1 a U5 sobre ocho requisitos verificables con su boceto exploratorio (`docs/U3/prototipo/U3_Prototipo_ReBiblioteca_Recorrido.png`) y ocho diagramas UML editables (`docs/U4/modelos/`), además de dos cadenas completas de calidad bajo ISO/IEC 25010:2023 con pruebas diseñadas y metas propuestas en el informe final (`docs/U5/U5-E01_ReBiblioteca_CalidadYCierre.pdf`).
 
-  ## Integrantes y rotación de roles (Unidad 5)
+## 2. Integrantes y roles por unidad
 
-  | Estudiante (orden alfabético, apellidos en MAYÚSCULAS) | Rol en Unidad 5 | Rotación U1–U4 | Rama U5 |
-  | :--- | :--- | :--- | :--- |
-  | **CASTAÑEDA SAAVEDRA Álvaro Emiliano** | **Desarrollo** (Desarrollo 1) | U1: Desarrollo · U2: Calidad/Doc. · U3: Coordinación · U4: Análisis | `u5-alvaro-castaneda` |
-  | **HERNÁNDEZ GARCÍA Raúl** | **Análisis** | U1: Análisis · U2: Desarrollo · U3: Documentación · U4: Coord./QA | `u5-raul-hernandez` |
-  | **NÚÑEZ DÍAZ Justin Emmanuel** | **Documentación** | U1: Calidad/Doc. · U2: Coordinación · U3: Análisis/QA · U4: Desarrollo | `u5-justin-nunez` |
-  | **RIVAS ESCOBAR Mario Alberto** | **Coordinación y QA** *(acumulado por equipo de 4)* | U1: Coordinación · U2: Análisis · U3: Desarrollo · U4: Documentación | `u5-mario-rivas` |
+| Nombre y apellido | U1 | U2 | U3 | U4 | U5 |
+|---|---|---|---|---|---|
+| CASTAÑEDA SAAVEDRA Álvaro Emiliano | Desarrollo | Calidad y documentación | Coordinación | Análisis | Desarrollo |
+| HERNÁNDEZ GARCÍA Raúl | Análisis | Desarrollo | Documentación | Coordinación y apoyo QA | Análisis |
+| NÚÑEZ DÍAZ Justin Emmanuel | Calidad y documentación | Coordinación | Análisis y QA | Desarrollo | Documentación |
+| RIVAS ESCOBAR Mario Alberto | Coordinación | Análisis | Desarrollo / Prototipo | Documentación | Coordinación y QA |
 
-  ## Entregables y archivos editables en `main` (U1–U5)
+**Cambios de integrantes o proyecto:** Sin cambios.
 
-  - **Unidad 1 — Problema, alcance y equipo:** [`docs/U1/`](docs/U1/)
-    - [Propuesta del proyecto](docs/U1/U1-E01/Propuesta_Proyecto_FIS_Biblioteca-v2.pdf) · [Acta inicial](docs/U1/U1-E01/Acta_Organizacion_Inicial_Equipo_Clase_5_FIS_2026.pdf) · [Investigación técnica](docs/U1/U1-E01/Pibbles_C6-A01_Investigacion.pdf) · [Análisis individuales (`U1-E02`)](docs/U1/U1-E02/)
-  - **Unidad 2 — Modelado de negocio (`AS-IS` y `TO-BE`):** [`docs/U2/`](docs/U2/)
-    - [Modelo de negocio (`U2-E01`)](docs/U2/U2-E01/U2-E01_RE_Biblioteca_ModeloNegocio.pdf) · [Análisis individuales (`U2-E02`)](docs/U2/U2-E02/)
-  - **Unidad 3 — Requisitos y boceto exploratorio:** [`docs/U3/`](docs/U3/)
-    - [Especificación de requisitos (`U3-E01`)](docs/U3/U3-E01_ReBiblioteca_Requisitos%20.pdf) · [Presentación (`U3-E01`)](docs/U3/U3-E01_ReBiblioteca_Presentacion.pptx) · [Aportes `.md`](docs/U3/aportes/)
-    - **Prototipo y archivo editable:** [Recorrido PNG](docs/U3/prototipo/U3_Prototipo_ReBiblioteca_Recorrido.png) · [Editable Excalidraw](docs/U3/prototipo/recorrido-principal.excalidraw)
-  - **Unidad 4 — Modelo de análisis UML:** [`docs/U4/`](docs/U4/)
-    - [Modelo de análisis integrado (`U4-E01`)](docs/U4/U4-E01_ReBiblioteca_ModeloAnalisis.pdf) · [Aportes `.md`](docs/U4/aportes/) · Escenarios individuales (`U4-E02`): [Álvaro](docs/U4/U4-E02_Alvaro_Castaneda_Escenario.pdf) · [Justin](docs/U4/U4-E02_Justin_Nunez_Escenario.pdf) · [Mario](docs/U4/U4-E02_Mario_Rivas_Escenario.pdf) · [Raúl](docs/U4/U4-E02_Raul_Hernandez_Escenario.pdf)
-    - **Editables `.drawio` del equipo (`docs/U4/modelos/`):** [Casos de uso](docs/U4/modelos/U4-E01_CasosUso.drawio) · [Dominio](docs/U4/modelos/U4-E01_Dominio.drawio) · [Clases](docs/U4/modelos/U4-E01_Clases.drawio) · [Secuencia](docs/U4/modelos/U4-E01_Secuencia.drawio)
-    - **Editables `.drawio` individuales (4/4):** [Álvaro (`RF-02`)](docs/U4/modelos/individuales/U4-E02_Alvaro_Castaneda_Secuencia.drawio) · [Raúl (`RF-06`)](docs/U4/modelos/individuales/U4-E02_Raul_Hernandez_Secuencia.drawio) · [Justin (`RF-04`/`RNF-02`)](docs/U4/modelos/individuales/U4-E02_Justin_Nunez_Secuencia.drawio) · [Mario (`RF-03`/`RNF-01`)](docs/U4/modelos/individuales/U4-E02_Mario_Rivas_Secuencia.drawio)
-  - **Unidad 5 — Calidad, riesgos y continuidad:** [`docs/U5/`](docs/U5/)
-    - [Informe Final U5 (`U5-E01`, `U5-E02` en G y `U5-E04` en H)](docs/U5/U5-E01_ReBiblioteca_CalidadYContinuidad.pdf)
-    - [Aportes individuales `.md`](docs/U5/aportes/) · [Flujo de revisión PNG](docs/U5/figuras/U5_Flujo_Revision_PR.png) · [Editable `.drawio`](docs/U5/figuras/U5_Flujo_Revision_PR.drawio)
-    - *Nota:* en la Unidad 5 los análisis individuales (`U5-E02`) y bitácoras (`U5-E04`) van dentro del informe único en los Apartados G y H, por lo que no se crean archivos separados en `gestión/bitacoras/U5/`.
-  - **Gestión (Acuerdos y bitácoras U1–U4):**
-    - [Acuerdos de trabajo](gesti%C3%B3n/acuerdos/Q08_Acuerdos_Trabajo.pdf) · [Bitácoras U1–U4](gesti%C3%B3n/bitacoras/)
+## 3. Evidencias finales en `main`
 
-  ## Seguimiento
+| Unidad | Qué se trabajó y qué se logró | Enlace real |
+|---|---|---|
+| U1 | Problema, propuesta inicial, acta de organización, investigación técnica y análisis individuales. | [Evidencias U1](docs/U1/) |
+| U2 | Delimitación del proceso, modelado AS-IS y TO-BE y análisis de reglas, riesgos y factibilidad. | [Evidencias U2](docs/U2/) |
+| U3 | Especificación de ocho requisitos verificables, criterios de aceptación y prototipo de baja fidelidad. | [Evidencias U3](docs/U3/) |
+| U4 | Modelo de análisis integrado (casos de uso, dominio, clases, secuencia) y escenarios individuales. | [Informe U4](docs/U4/U4-E01_ReBiblioteca_ModeloAnalisis.pdf) |
+| U5 | Plan de calidad, seguridad, mantenimiento, aseguramiento del proceso, análisis individuales (G), bitácoras (H) y continuidad. | [Informe U5](docs/U5/U5-E01_ReBiblioteca_CalidadYCierre.pdf) |
 
-  - **Tablero Trello:** https://trello.com/b/UyXPVS5U
-  - **Pull Request inicial Unidad 5 (estructura `docs/U5/`):** https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/pull/36
-  - **Historial completo de Pull Requests integrados:** https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/pulls?q=is%3Apr+is%3Aclosed
-  - **Classroom:** https://classroom.google.com/u/2/c/ODc1NzMxODg4OTkw?hl=es
+## 4. Originales y editables
+
+| Trabajo | Enlace al original o carpeta |
+|---|---|
+| U2: procesos AS-IS y TO-BE | No disponible (diagramas integrados en [U2-E01](docs/U2/U2-E01/U2-E01_RE_Biblioteca_ModeloNegocio.pdf)) |
+| U3: prototipo o wireframes | [Abrir diseño](docs/U3/prototipo/recorrido-principal.excalidraw) |
+| U4: casos de uso, dominio, clases y secuencia del proyecto | [Abrir editables](docs/U4/modelos/) |
+| U5: flujo de revisión por Pull Requests | [Abrir editable](docs/U5/figuras/U5_Flujo_Revision_PR.drawio) |
+
+**Pruebas:** diseñadas, no ejecutadas; consultar el apartado B del informe U5.
+
+## 5. Seguimiento y colaboración
+
+- **Trello:** [Tablero del proyecto](https://trello.com/b/UyXPVS5U).
+- **Actividad principal de U5:** [ACT-50: U5 Verificación final en main, registro de commit final y cierre](https://trello.com/c/M2DV9XGz/60-act-50-u5-verificaci%C3%B3n-final-en-main-registro-de-commit-final-y-cierre). — Consolidación del informe final A–I, actualización del README, revisión cruzada de PRs e integración en `main`.
+- **PR individuales U5:** [Raúl Hernández](https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/pull/37) · [Álvaro Castañeda](https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/pull/38) · [Mario Rivas](https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/pull/39) · [Justin Núñez](https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/pull/40).
+- **Rama de integración U5:** [u5-integracion](https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/tree/u5-integracion).
+- **PR general hacia main:** [Consultar PR del repositorio](https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/pulls?q=is%3Apr+is%3Aclosed).
+
+## 6. Revisión cruzada y continuidad
+
+- **Proyecto que revisamos:** Fichados.
+- **Proyecto que nos revisó:** No se recibió revisión.
+- **Observaciones y decisiones:** consultar el apartado E del [informe U5](docs/U5/U5-E01_ReBiblioteca_CalidadYCierre.pdf).
+- **Pendientes de continuidad:** consultar el apartado F del mismo informe.
+- **Siguiente paso prioritario:** Confirmar en entrevista con el encargado de biblioteca el medio de captura en puerta y si se aprueba la propuesta de registro manual excepcional (`RF-01`, `RF-03` y `RF-06`), porque estas reglas condicionan directamente la interfaz de mostrador, el flujo principal de validación y las pruebas de aceptación antes de iniciar cualquier programación.
