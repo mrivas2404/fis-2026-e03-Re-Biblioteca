@@ -1,0 +1,23 @@
+# Aporte Unidad 5 — NÚÑEZ DÍAZ Justin Emmanuel
+
+- **Rol en Unidad 5:** Documentación
+- **Rama de trabajo:** `u5-justin-nunez`
+- **Tarjetas Trello:** `ACT-43`, `ACT-47` y `ACT-49`
+- **PR inicial integrado:** https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/pull/36
+
+## Apartado F · Continuidad del proyecto (3 pendientes reales)
+1. **Confirmar captura en puerta y validar propuesta de registro manual (`RF-01`, `RF-03`, `RF-06`):** punto de partida en [`U4-E01_ReBiblioteca_ModeloAnalisis.pdf`](https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/blob/main/docs/U4/U4-E01_ReBiblioteca_ModeloAnalisis.pdf) y [`U4-E02_Raul_Hernandez_Escenario.pdf`](https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/blob/main/docs/U4/U4-E02_Raul_Hernandez_Escenario.pdf). Entrevistar al encargado de biblioteca; cierre con fuente `F-05` y reglas validadas por PR.
+2. **Acordar columnas del padrón CSV/JSON con Control Escolar y separar flujos `RF-04` y `RNF-02`:** punto de partida en [`U4-E02_Justin_Nunez_Escenario.pdf`](https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/blob/main/docs/U4/U4-E02_Justin_Nunez_Escenario.pdf) y [`U4-E01_Clases.drawio`](https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/blob/main/docs/U4/modelos/U4-E01_Clases.drawio). Confirmar archivo de muestra y modelar aparte carga CSV (con rechazo) y cola offline; cierre con `.drawio` revisado en PR.
+3. **Depurar modelos U4 y actualizar boceto U3:** punto de partida en [`U4-E01_Dominio.drawio`](https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/blob/main/docs/U4/modelos/U4-E01_Dominio.drawio), [`U4-E01_Secuencia.drawio`](https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/blob/main/docs/U4/modelos/U4-E01_Secuencia.drawio) y [`recorrido-principal.excalidraw`](https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/blob/main/docs/U3/prototipo/recorrido-principal.excalidraw). Sacar decisiones técnicas del dominio, emparejar `guardarInmutable` con hora del servidor, separar `0 accesos` vs. error en `RF-02` y actualizar el boceto; cierre con editables aprobados por QA en PR.
+
+## Apartado G.3 · Análisis individual (`U5-E02`)
+**Análisis del proyecto propio (`RF-04` y `RNF-02`):** Revisando mi escenario de U4 en U4-E02_Justin_Nunez_Escenario.pdf (https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/blob/main/docs/U4/U4-E02_Justin_Nunez_Escenario.pdf) y su secuencia (https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/blob/main/docs/U4/modelos/individuales/U4-E02_Justin_Nunez_Secuencia.drawio), vi el detalle que nos señaló la maestra: metí en un mismo flujo actualizar el padrón (RF-04) y recuperar accesos sin internet (RNF-02), aunque son procesos distintos. Por mezclarlos, no se ve claro cómo se rechaza un CSV con columnas mal puestas ni cómo se confirma la carga. En uso real, un archivo dañado podría echar a perder la lista vigente y frenar la entrada, o bien al volver la red se duplicarían filas. Propongo separar ambos flujos: que importarArchivo valide columnas antes de tocar el padrón (rechaza y avisa si falta matrícula, o confirma el total cargado) y que ColaOfflineLocal use una llave única al subir en FIFO. Se comprobaría cargando un CSV incompleto y reenviando dos veces el mismo lote offline.
+
+**Comparación de enfoques (CMMI vs. SPICE):** Al comparar CMMI (ISACA) con SPICE (ISO/IEC 33000), CMMI ordena prácticas clave como control de versiones y líneas base, mientras que SPICE sirve para evaluar qué tan maduro está un proceso. Para RE: Biblioteca prefiero aplicar el control de configuración de CMMI (sin decir que estamos certificados), comprobable con ramas individuales, PR revisados y el commit final en el TXT.
+
+## Apartado H.3 · Bitácora, retrospectiva y transferencia (`U5-E04`)
+- **Aportación real:** Revisé GitHub/Trello/README de Fichados (Bloque 6, U5-E03), creé la carpeta docs/U5/ en PR #36 (https://github.com/mrivas2404/fis-2026-e03-Re-Biblioteca/pull/36), redacté Continuidad (F), IA/Referencias (I) y G.3, integré el PDF U5-E01, actualicé README.md y armé el ZIP. Verificable en PR #36, docs/U5/, README.md y tarjetas ACT-43, ACT-47 y ACT-49.
+- **Aprendizaje y transferencia:** Entendí por qué separar procesos distintos (padrón vs. offline) y verificar rutas exactas; habría completado mis archivos de U3 en main a tiempo. Quien siga debe confirmar columnas CSV (RF-04) y probar la cola FIFO.
+
+## Apartado I · Declaración de IA y Referencias
+- Se usó Google Gemini como apoyo para ordenar los apartados A–I, tablas ISO/IEC 25010 y formato APA 7; descartamos cualquier prueba no ejecutada u observación inventada y los cuatro integrantes verificamos el contenido contra el repositorio real.
