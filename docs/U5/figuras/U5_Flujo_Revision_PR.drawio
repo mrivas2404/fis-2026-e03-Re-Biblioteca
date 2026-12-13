@@ -1,0 +1,51 @@
+<mxfile host="app.diagrams.net" modified="2026-12-09T19:00:00.000Z" agent="Equipo 7 RE: Biblioteca" version="24.7.17">
+  <diagram id="u5-flujo-pr" name="Flujo_Revision_PR_U5">
+    <mxGraphModel dx="1200" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t1" value="Flujo de control de cambios, revisión cruzada e integración — RE: Biblioteca (Unidad 5)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="80" y="15" width="940" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" value="&lt;b&gt;1. Rama individual&lt;/b&gt;&lt;br&gt;&lt;br&gt;u5-nombre-apellido&lt;br&gt;desde main actualizado&lt;br&gt;(sin editar main)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1A1A1A;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="40" y="70" width="180" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" value="&lt;b&gt;2. Commit y PR&lt;/b&gt;&lt;br&gt;&lt;br&gt;docs(U5): mensaje claro&lt;br&gt;Abrir PR con enlace a&lt;br&gt;tarjeta individual ACT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F4F4;strokeColor=#1A1A1A;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="250" y="70" width="180" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" value="&lt;b&gt;3. Revisión par / QA&lt;/b&gt;&lt;br&gt;&lt;br&gt;Comentario técnico y&lt;br&gt;aprobación explícita&lt;br&gt;(sin autoaprobar)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EBEBEB;strokeColor=#1A1A1A;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="460" y="70" width="180" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" value="&lt;b&gt;4. Merge a main&lt;/b&gt;&lt;br&gt;&lt;br&gt;Integración verificada&lt;br&gt;y conservación de&lt;br&gt;historial de PR" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F4F4;strokeColor=#1A1A1A;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="670" y="70" width="180" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" value="&lt;b&gt;5. Cierre y control&lt;/b&gt;&lt;br&gt;&lt;br&gt;Comprobar PDF/README,&lt;br&gt;registrar commit final&lt;br&gt;y cerrar tarjeta Trello" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1A1A1A;fontFamily=Arial;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="880" y="70" width="180" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;endArrow=classic;" edge="1" parent="1" source="s1" target="s2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;endArrow=classic;" edge="1" parent="1" source="s2" target="s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;endArrow=classic;" edge="1" parent="1" source="s3" target="s4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;endArrow=classic;" edge="1" parent="1" source="s4" target="s5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ef" value="Si hay observaciones de QA: corregir en la misma rama y volver a revisar" style="edgeStyle=orthogonalEdgeStyle;html=1;dashed=1;strokeColor=#333333;fontFamily=Arial;fontSize=10;fontStyle=2;fontColor=#222222;endArrow=classic;" edge="1" parent="1" source="s3" target="s2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="215" />
+              <mxPoint x="340" y="215" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ci" value="Propuesta futura de Integración Continua (GitHub Actions, no configurada aún): validar enlaces Markdown, nomenclatura y XML de archivos .drawio en cada PR." style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=#F7F7F7;strokeColor=#666666;fontFamily=Arial;fontSize=10;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="40" y="255" width="1020" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
